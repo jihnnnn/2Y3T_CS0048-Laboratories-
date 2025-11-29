@@ -1,0 +1,9 @@
++--------+-----+------------+--------+-----------+
+|  Name  | Age |    City    | School |   Course  |
++--------+-----+------------+--------+-----------+
+|  Jed   |  19 | Muntinlupa |  FEU   |    BSCS   |
+| Alyssa |  20 | Muntinlupa |  EAC   | Dentistry |
+| Dwayne |  20 |   Cavite   |  FEU   |    BSCS   |
+| Lance  |  99 |   Cavite   |  FEU   |    BSCS   |
+|  Mark  |  20 | Paranaque  |  FEU   |    BSCS   |
++--------+-----+------------+--------+-----------+
